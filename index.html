@@ -89,8 +89,9 @@ const SITE = {
     display:flex;align-items:center;justify-content:center;
     font-size:14px;font-weight:700;letter-spacing:.04em;
   }
-  .brand-name{font-weight:700;font-size:18px;letter-spacing:-0.01em;line-height:1.15;white-space:nowrap}
-  .brand-sub{display:block;font-size:11.5px;font-weight:600;letter-spacing:.01em;color:var(--muted);margin-top:1px;white-space:nowrap}
+  .brand-text{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+  .brand-name{font-weight:700;font-size:18px;letter-spacing:-0.01em;line-height:1.05;white-space:nowrap}
+  .brand-sub{display:block;font-size:11.5px;font-weight:600;letter-spacing:.01em;color:var(--muted);margin:2px 0 0;padding:0;white-space:nowrap}
   nav.links{display:flex;gap:26px;font-size:14.5px;white-space:nowrap}
   nav.links a{color:var(--body);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
   nav.links a:hover{color:var(--brand);border-bottom-color:var(--brand)}
@@ -246,7 +247,7 @@ const SITE = {
     nav.links a.mid{display:none}
   }
   @media (max-width:620px){
-    .brand-sub{font-size:10.5px;margin-top:0}
+    .brand-sub{font-size:10.5px;margin-top:1px}
     .brand-name{font-size:16px}
     .mark{width:34px;height:34px;flex-basis:34px;font-size:13px}
     .bar{padding:13px 18px;gap:12px}
@@ -271,7 +272,7 @@ const SITE = {
   <div class="bar">
     <a class="brand" href="#top">
       <span class="mark">SE</span>
-      <span>
+      <span class="brand-text">
         <span class="brand-name">Sriram Enterprises</span>
         <span class="brand-sub">Built on Trust.</span>
       </span>
@@ -293,7 +294,7 @@ const SITE = {
         <div>
           <p class="eyebrow">Electrical · Plumbing · Mechanical · Fire safety · STP</p>
           <h1>Sriram Enterprises</h1>
-          <p class="lead">A services contractor for electrical, plumbing, mechanical, fire safety and sewage treatment plant work. One agency, one schedule, from the first site visit to handover. Most of our work is in Hyderabad.</p>
+          <p class="lead">A services contractor for electrical, plumbing, mechanical, fire safety and sewage treatment plant work in Hyderabad. One agency, one schedule, from the first site visit to handover.</p>
           <div class="cta">
             <a id="ctaCall" class="btn ph" href="#contact">Call — number to be added</a>
             <a id="ctaMail" class="btn ghost ph" href="#contact">Email — address to be added</a>
