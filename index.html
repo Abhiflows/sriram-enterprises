@@ -19,10 +19,11 @@
      ===================================================================== -->
 <script>
 const SITE = {
-  phone:       "",   // e.g. "+91 98765 43210"
+  contact:     "P. Laxmi Narsimha",   // who to ask for
+  phone:       "+91 91828 17202",
   whatsapp:    "",   // leave "" to use the same number as phone
-  email:       "",   // e.g. "info@sriramenterprises.in"
-  address:     "",   // office / workshop address, as it should be printed
+  email:       "",   // no email yet; the contact row is left out until there is one
+  address:     "Shop No. 434, Laxmi White House, Kothapet, Hyderabad",
   gstin:       "36BYOPP0052Q2ZR",   // printed as it is on the quotation and the invoice
   projects:    []
 };
@@ -137,10 +138,6 @@ const SITE = {
   }
   .btn.ph{background:var(--ph-bg);border:1px dashed var(--ph-line);color:var(--ph-ink)}
   .btn.ph:hover{background:#fdefd2;border-color:var(--ph-line)}
-  .draft-note{
-    background:var(--ph-bg);border:1px dashed var(--ph-line);color:var(--ph-ink);
-    font-size:13px;line-height:1.55;padding:10px 14px;border-radius:3px;margin:0 0 24px;
-  }
 
   /* sections */
   section{padding:58px 0;border-bottom:1px solid var(--line);scroll-margin-top:72px}
@@ -264,7 +261,7 @@ const SITE = {
 
 <!-- DRAFT: delete this whole div (3 lines) when the real details are in -->
 <div class="draft">
-  <b>DRAFT</b> &nbsp;·&nbsp; Amber items are placeholders. Replace them from the <em>SITE</em> block at the top of this file before publishing.
+  <b>DRAFT</b> &nbsp;·&nbsp; This page is not published yet. Remove this line and the noindex tag in the head when it goes live.
 </div>
 
 <header class="site">
@@ -295,8 +292,8 @@ const SITE = {
           <h1>Sriram Enterprises</h1>
           <p class="lead">A services contractor for electrical, plumbing, mechanical, fire safety and sewage treatment plant work in Hyderabad. One agency, one schedule, from the first site visit to handover.</p>
           <div class="cta">
-            <a id="ctaCall" class="btn ph" href="#contact">Call — number to be added</a>
-            <a id="ctaMail" class="btn ghost ph" href="#contact">Email — address to be added</a>
+            <a id="ctaCall" class="btn" href="tel:+919182817202">Call +91 91828 17202</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
           </div>
         </div>
         <div class="hero-aside">
@@ -446,22 +443,11 @@ const SITE = {
       </div>
 
       <h3 class="sub-head">Completed works</h3>
-      <p class="draft-note" id="worksNote">Draft: the first card is a real project. The two below it are placeholders; real projects go into the <em>SITE</em> block at the top of this file, or delete those two until there are more.</p>
       <div class="works" id="worksGrid">
         <article class="project">
           <h3>Ganapathi Silk Tower</h3>
           <p class="meta">Mansoorabad, Hyderabad</p>
           <p>Electrical</p>
-        </article>
-        <article class="project">
-          <h3><span class="ph">PROJECT NAME NEEDED</span></h3>
-          <p class="meta"><span class="ph">LOCATION</span> · <span class="ph">YEAR</span></p>
-          <p><span class="ph">SCOPE — e.g. fire alarm and hydrant system, hostel</span></p>
-        </article>
-        <article class="project">
-          <h3><span class="ph">PROJECT NAME NEEDED</span></h3>
-          <p class="meta"><span class="ph">LOCATION</span> · <span class="ph">YEAR</span></p>
-          <p><span class="ph">SCOPE — e.g. 50 KLD packaged STP, one year O&amp;M</span></p>
         </article>
       </div>
     </div>
@@ -474,20 +460,20 @@ const SITE = {
       <div class="contact">
         <dl class="details">
           <div>
+            <dt>Contact person</dt>
+            <dd><span data-f="contact">P. Laxmi Narsimha</span></dd>
+          </div>
+          <div>
             <dt>Phone</dt>
-            <dd><a data-f="phone" class="ph" href="#contact">PHONE NUMBER NEEDED</a></dd>
+            <dd><a data-f="phone" href="tel:+919182817202">+91 91828 17202</a></dd>
           </div>
           <div>
             <dt>WhatsApp</dt>
-            <dd><a id="waLink" class="ph" href="#contact">WHATSAPP NUMBER NEEDED</a></dd>
-          </div>
-          <div>
-            <dt>Email</dt>
-            <dd><a data-f="email" class="ph" href="#contact">EMAIL ADDRESS NEEDED</a></dd>
+            <dd><a id="waLink" href="https://wa.me/919182817202">+91 91828 17202</a></dd>
           </div>
           <div>
             <dt>Office</dt>
-            <dd><span data-f="address" class="ph">OFFICE ADDRESS NEEDED</span></dd>
+            <dd><span data-f="address">Shop No. 434, Laxmi White House, Kothapet, Hyderabad</span></dd>
           </div>
           <div>
             <dt>GSTIN</dt>
@@ -515,7 +501,7 @@ const SITE = {
   <div class="wrap foot">
     <span class="name">Sriram Enterprises</span>
     <span>Electrical · Plumbing · Mechanical · Fire safety · STP</span>
-    <span>© <span id="yr">2026</span> Sriram Enterprises &nbsp;·&nbsp; GSTIN: <span data-f="gstin">36BYOPP0052Q2ZR</span></span>
+    <span>© <span id="yr">2026</span> M/s Sriram Enterprises &nbsp;·&nbsp; GSTIN: <span data-f="gstin">36BYOPP0052Q2ZR</span></span>
   </div>
 </footer>
 
@@ -531,7 +517,7 @@ const SITE = {
   }
 
   // plain text fields
-  ["phone", "email", "address", "gstin"].forEach(function (k) {
+  ["contact", "phone", "email", "address", "gstin"].forEach(function (k) {
     var v = val(k);
     if (!v) return;
     document.querySelectorAll('[data-f="' + k + '"]').forEach(function (n) {
