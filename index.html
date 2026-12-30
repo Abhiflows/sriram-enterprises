@@ -24,7 +24,6 @@ const SITE = {
   email:       "",   // e.g. "info@sriramenterprises.in"
   address:     "",   // office / workshop address, as it should be printed
   hours:       "",   // e.g. "Monday to Saturday, 9 am to 7 pm"
-  gstin:       "",   // optional
   projects:    []
 };
 </script>
@@ -494,10 +493,6 @@ const SITE = {
             <dt>Working hours</dt>
             <dd><span data-f="hours" class="ph">WORKING HOURS NEEDED</span></dd>
           </div>
-          <div>
-            <dt>GSTIN</dt>
-            <dd><span data-f="gstin" class="ph">GSTIN NEEDED</span></dd>
-          </div>
         </dl>
 
         <div class="send">
@@ -520,7 +515,7 @@ const SITE = {
   <div class="wrap foot">
     <span class="name">Sriram Enterprises</span>
     <span>Electrical · Plumbing · Mechanical · Fire safety · STP</span>
-    <span>© <span id="yr">2026</span> Sriram Enterprises &nbsp;·&nbsp; GSTIN: <span class="ph" data-f="gstin">GSTIN NEEDED</span></span>
+    <span>© <span id="yr">2026</span> Sriram Enterprises</span>
   </div>
 </footer>
 
@@ -536,7 +531,7 @@ const SITE = {
   }
 
   // plain text fields
-  ["phone", "email", "address", "hours", "gstin"].forEach(function (k) {
+  ["phone", "email", "address", "hours"].forEach(function (k) {
     var v = val(k);
     if (!v) return;
     document.querySelectorAll('[data-f="' + k + '"]').forEach(function (n) {
