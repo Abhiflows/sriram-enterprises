@@ -23,7 +23,6 @@ const SITE = {
   whatsapp:    "",   // leave "" to use the same number as phone
   email:       "",   // e.g. "info@sriramenterprises.in"
   address:     "",   // office / workshop address, as it should be printed
-  hours:       "",   // e.g. "Monday to Saturday, 9 am to 7 pm"
   projects:    []
 };
 </script>
@@ -489,10 +488,6 @@ const SITE = {
             <dt>Office</dt>
             <dd><span data-f="address" class="ph">OFFICE ADDRESS NEEDED</span></dd>
           </div>
-          <div>
-            <dt>Working hours</dt>
-            <dd><span data-f="hours" class="ph">WORKING HOURS NEEDED</span></dd>
-          </div>
         </dl>
 
         <div class="send">
@@ -531,7 +526,7 @@ const SITE = {
   }
 
   // plain text fields
-  ["phone", "email", "address", "hours"].forEach(function (k) {
+  ["phone", "email", "address"].forEach(function (k) {
     var v = val(k);
     if (!v) return;
     document.querySelectorAll('[data-f="' + k + '"]').forEach(function (n) {
