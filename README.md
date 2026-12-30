@@ -12,13 +12,12 @@ Open `index.html` and look near the top, just after the `<title>`. There is a bl
 
 ```js
 const SITE = {
-  serviceArea: "",
-  phone:       "",
+  contact:     "P. Laxmi Narsimha",
+  phone:       "+91 91828 17202",
   whatsapp:    "",
   email:       "",
-  address:     "",
-  hours:       "",
-  gstin:       "",
+  address:     "Shop No. 434, Laxmi White House, Kothapet, Hyderabad",
+  gstin:       "36BYOPP0052Q2ZR",
   projects:    []
 };
 ```
@@ -38,20 +37,14 @@ projects: [
 ]
 ```
 
-Three placeholder cards are shown until real entries are added.
+The Completed works block currently shows one card, Ganapathi Silk Tower, written directly in the HTML. Adding entries to `projects` replaces that card with the list.
 
-## What must be supplied before it goes live
+## Still to come from the company
 
-1. Phone number
-2. WhatsApp number (if different)
-3. Email address
-4. Office address as it should be printed
-5. Working hours
-6. Service area (e.g. "Hyderabad and across Telangana")
-7. GSTIN, if the company wants it shown
-8. Real completed projects — name, location, scope, year — or delete the Works section
-9. Company logo, if there is one (the site currently uses an "SE" monogram)
-10. Confirmation that the four points under "How we work" are true for the company; they are written as commitments, not as history, but they still have to be promises the company will keep
+1. Email address, if they want one shown (the contact row stays hidden until there is one)
+2. More completed projects — name, location, scope, year
+3. A company logo, if there is one (the site currently uses an "SE" monogram)
+4. Confirmation that the four points under "How we work" are true for the company; they are written as commitments, not as history, but they still have to be promises the company will keep
 
 ## Publishing on GitHub Pages
 
@@ -62,12 +55,9 @@ Three placeholder cards are shown until real entries are added.
 
 Every later change: edit the file in the repository, commit, and the same link updates.
 
-## Two things to remove when the real details are in
+## Live
 
-- The amber banner at the top of the page: delete the `<div class="draft"> … </div>` block.
-- The `<meta name="robots" content="noindex">` line in the head, so search engines can index the site.
-
-Both are marked with `DRAFT` comments in the file.
+The page is published. The draft banner and the noindex tag have been removed, so the site can be indexed and nothing on it says "draft".
 
 ## Image credits
 
