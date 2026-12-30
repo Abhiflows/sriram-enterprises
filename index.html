@@ -23,6 +23,7 @@ const SITE = {
   whatsapp:    "",   // leave "" to use the same number as phone
   email:       "",   // e.g. "info@sriramenterprises.in"
   address:     "",   // office / workshop address, as it should be printed
+  gstin:       "36BYOPP0052Q2ZR",   // printed as it is on the quotation and the invoice
   projects:    []
 };
 </script>
@@ -488,6 +489,10 @@ const SITE = {
             <dt>Office</dt>
             <dd><span data-f="address" class="ph">OFFICE ADDRESS NEEDED</span></dd>
           </div>
+          <div>
+            <dt>GSTIN</dt>
+            <dd><span data-f="gstin">36BYOPP0052Q2ZR</span></dd>
+          </div>
         </dl>
 
         <div class="send">
@@ -510,7 +515,7 @@ const SITE = {
   <div class="wrap foot">
     <span class="name">Sriram Enterprises</span>
     <span>Electrical · Plumbing · Mechanical · Fire safety · STP</span>
-    <span>© <span id="yr">2026</span> Sriram Enterprises</span>
+    <span>© <span id="yr">2026</span> Sriram Enterprises &nbsp;·&nbsp; GSTIN: <span data-f="gstin">36BYOPP0052Q2ZR</span></span>
   </div>
 </footer>
 
@@ -526,7 +531,7 @@ const SITE = {
   }
 
   // plain text fields
-  ["phone", "email", "address"].forEach(function (k) {
+  ["phone", "email", "address", "gstin"].forEach(function (k) {
     var v = val(k);
     if (!v) return;
     document.querySelectorAll('[data-f="' + k + '"]').forEach(function (n) {
