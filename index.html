@@ -198,12 +198,22 @@ const SITE = {
   }
   .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
   .tile{
-    min-height:96px;border:1px solid var(--line);border-radius:3px;background:var(--paper);
+    min-height:142px;border:1px solid var(--line);border-radius:3px;background:var(--paper);
     display:flex;flex-direction:column;align-items:center;justify-content:center;
-    text-align:center;padding:14px 12px;
+    text-align:center;padding:16px 12px;
   }
-  .tile .n{font-size:14px;font-weight:600;color:var(--ink);line-height:1.3}
-  .tile .e{font-size:11px;color:var(--muted);line-height:1.35;margin-top:5px}
+  .tile img.mark{height:38px;width:auto;max-width:100%;display:block;margin:0 0 11px}
+  .tile .mono{
+    width:38px;height:38px;flex:0 0 38px;border:1px solid #a9b5c0;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;margin:0 0 11px;
+    font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--ink);
+  }
+  .tile .n{font-size:13px;font-weight:600;color:var(--ink);line-height:1.3}
+  .tile .e{font-size:10.5px;color:var(--muted);line-height:1.35;margin-top:5px}
+  .sub-head{
+    font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--ink);margin:46px 0 14px;padding-bottom:12px;border-bottom:2px solid var(--ink);
+  }
 
   /* contact */
   .contact{display:grid;grid-template-columns:1.05fr .95fr;gap:44px}
@@ -271,8 +281,7 @@ const SITE = {
     <nav class="links">
       <a href="#services">Services</a>
       <a class="mid" href="#approach">How we work</a>
-      <a href="#works">Projects</a>
-      <a class="mid" href="#clients">Clients</a>
+      <a href="#work">Work</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -413,11 +422,34 @@ const SITE = {
     </div>
   </section>
 
-  <section id="works">
+  <section id="work">
     <div class="wrap">
-      <p class="kicker">Completed works</p>
-      <h2>Projects</h2>
-      <p class="draft-note" id="worksNote">Draft: the three cards below are placeholders. Real projects go into the <em>SITE</em> block at the top of this file, or delete this section until there are some.</p>
+      <p class="kicker">Our clients</p>
+      <h2>Who we work for</h2>
+      <p class="intro">We take pride in serving a diverse clientele, including government utilities and leading private developers:</p>
+      <div class="clients">
+        <div class="client-group">
+          <h3>Government Utilities</h3>
+          <div class="tiles">
+            <div class="tile"><div class="mono">TS</div><span class="n">TSGENCO</span><span class="e">Telangana State Power Generation Corporation Limited</span></div>
+            <div class="tile"><img class="mark" src="assets/tgnpdcl.png" alt="TGNPDCL logo" width="314" height="220"><span class="n">TGNPDCL</span><span class="e">Telangana Northern Power Distribution Company Limited</span></div>
+            <div class="tile"><img class="mark" src="assets/apepdcl.png" alt="APEPDCL logo" width="176" height="220"><span class="n">APEPDCL</span><span class="e">Andhra Pradesh Eastern Power Distribution Company Limited</span></div>
+          </div>
+        </div>
+        <div class="client-group">
+          <h3>Private Developers</h3>
+          <div class="tiles">
+            <div class="tile"><div class="mono">GD</div><span class="n">Ganapathi Developers</span></div>
+            <div class="tile"><div class="mono">NI</div><span class="n">Navya Infra Developers</span></div>
+            <div class="tile"><div class="mono">AE</div><span class="n">AVASA Emerald</span></div>
+            <div class="tile"><div class="mono">GL</div><span class="n">Green Leaves</span></div>
+            <div class="tile"><div class="mono">MI</div><span class="n">Maram Infra Developers</span></div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-head">Completed works</h3>
+      <p class="draft-note" id="worksNote">Draft: the three cards below are placeholders. Real projects go into the <em>SITE</em> block at the top of this file, or delete this part until there are some.</p>
       <div class="works" id="worksGrid">
         <article class="project">
           <h3><span class="ph">PROJECT NAME NEEDED</span></h3>
@@ -434,34 +466,6 @@ const SITE = {
           <p class="meta"><span class="ph">LOCATION</span> · <span class="ph">YEAR</span></p>
           <p><span class="ph">SCOPE — e.g. 50 KLD packaged STP, one year O&amp;M</span></p>
         </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="clients">
-    <div class="wrap">
-      <p class="kicker">Our clients</p>
-      <h2>Who we work for</h2>
-      <p class="intro">We take pride in serving a diverse clientele, including government utilities and leading private developers:</p>
-      <div class="clients">
-        <div class="client-group">
-          <h3>Government Utilities</h3>
-          <div class="tiles">
-            <div class="tile"><span class="n">TSGENCO</span><span class="e">Telangana State Power Generation Corporation Limited</span></div>
-            <div class="tile"><span class="n">TGNPDCL</span><span class="e">Telangana Northern Power Distribution Company Limited</span></div>
-            <div class="tile"><span class="n">APEPDCL</span><span class="e">Andhra Pradesh Eastern Power Distribution Company Limited</span></div>
-          </div>
-        </div>
-        <div class="client-group">
-          <h3>Private Developers</h3>
-          <div class="tiles">
-            <div class="tile"><span class="n">Ganapathi Developers</span></div>
-            <div class="tile"><span class="n">Navya Infra Developers</span></div>
-            <div class="tile"><span class="n">AVASA Emerald</span></div>
-            <div class="tile"><span class="n">Green Leaves</span></div>
-            <div class="tile"><span class="n">Maram Infra Developers</span></div>
-          </div>
-        </div>
       </div>
     </div>
   </section>
