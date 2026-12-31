@@ -5,7 +5,7 @@ A single-file static site, built for GitHub Pages. No build step, no external fo
 Files:
 
 - `index.html` — the home page. The one-pager: hero, About, Services, Projects, Work, Contact.
-- `info.html` — the Information Corner, on its own page at `/info.html`. It carries the same header, footer and style block as the home page.
+- `info.html` — the Education Corner, on its own page at `/info.html`. It carries the same header, footer and style block as the home page.
 
 The two pages share one style block and one `SITE` block. A change to the look, or to a phone number, address or GSTIN, has to be made in both files.
 
@@ -42,7 +42,7 @@ projects: [
 
 The Completed works block currently shows one card, Ganapathi Silk Tower, written directly in the HTML. Adding entries to `projects` replaces that card with the list.
 
-## The Information Corner (`info.html`)
+## The Education Corner (`info.html`)
 
 Bills and rules that affect the trades. Each entry gives the name, the exact stage it has reached, the date, one sentence on what it changes, and a link to the official source. The section shows an "as on" date, because bills move.
 
