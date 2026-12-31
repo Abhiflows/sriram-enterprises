@@ -56,6 +56,10 @@ Rules for adding or changing an entry:
 
 The current entry is the Telangana Fire Service (Amendment) Bill, 2026, L.A. Bill No. 29 of 2026, with the Legislature's Bills and Acts page as its source.
 
+## Tools on site (`info.html`)
+
+The second section on the same page lists the instruments used on site, grouped electrical, plumbing and fire. Each one gives the name, one line on what it measures or does, and one line on where it is used. Model numbers and standards are left out on purpose: the page says what the tool does, not what to buy.
+
 ## Still to come from the company
 
 1. Email address, if they want one shown (the contact row stays hidden until there is one)

@@ -290,6 +290,13 @@ const SITE = {
   .notice .src a:hover{border-bottom-color:var(--brand)}
   .info-foot{font-size:13.5px;color:var(--muted);margin-top:18px}
 
+  /* tools on site */
+  .tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin:18px 0 0}
+  .tool{border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;background:var(--paper)}
+  .tool dt{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:7px}
+  .tool dd{margin:0;font-size:14px;line-height:1.5;color:var(--body)}
+  .tool dd.use{color:var(--muted);margin-top:6px}
+
   /* footer */
   footer.site{padding:30px 0 40px;background:var(--paper2);border-top:1px solid var(--line)}
   .foot{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:baseline;justify-content:space-between;font-size:13px;color:var(--muted)}
@@ -442,7 +449,102 @@ const SITE = {
     </div>
   </section>
 
+  <section id="tools">
+    <div class="wrap">
+      <p class="kicker">How stuff works</p>
+      <h2>Instruments and tools on site</h2>
+      <p class="intro">What each one measures, and where it is used on a site. Plain descriptions, grouped by trade. No model numbers: this is what the tool does, not what to buy.</p>
+      <h3 class="sub-head">Electrical</h3>
+      <dl class="tools">
+        <div class="tool">
+          <dt>Voltmeter</dt>
+          <dd>Shows the voltage between two points.</dd>
+          <dd class="use">Used to confirm a line is dead before work starts.</dd>
+        </div>
+        <div class="tool">
+          <dt>Ammeter</dt>
+          <dd>Shows how much current a circuit is drawing.</dd>
+          <dd class="use">Used to check the load on a circuit or a motor.</dd>
+        </div>
+        <div class="tool">
+          <dt>Multimeter</dt>
+          <dd>One handheld meter for voltage, current and resistance.</dd>
+          <dd class="use">Used for everyday fault finding at points, switches and panels.</dd>
+        </div>
+        <div class="tool">
+          <dt>Clamp meter</dt>
+          <dd>Reads current by clamping around a cable, without cutting it.</dd>
+          <dd class="use">Used to check the load on a live cable or a panel feeder.</dd>
+        </div>
+        <div class="tool">
+          <dt>Insulation resistance tester</dt>
+          <dd>Sends a test voltage through the insulation and shows whether it leaks.</dd>
+          <dd class="use">Used on new wiring before it is energised, and on wiring that keeps tripping.</dd>
+        </div>
+        <div class="tool">
+          <dt>Earth resistance tester</dt>
+          <dd>Measures how well an earth electrode is connected to the ground.</dd>
+          <dd class="use">Used after earthing work, and on every new installation.</dd>
+        </div>
+        <div class="tool">
+          <dt>Continuity tester</dt>
+          <dd>Checks that a path is complete, so a wire goes where it should.</dd>
+          <dd class="use">Used to trace wires and check joints before the power is switched on.</dd>
+        </div>
+        <div class="tool">
+          <dt>RCCB trip tester</dt>
+          <dd>Checks that the earth leakage switch trips, and how fast.</dd>
+          <dd class="use">Used at handover and in the periodic safety check.</dd>
+        </div>
+        <div class="tool">
+          <dt>Lux meter</dt>
+          <dd>Measures how much light falls on a surface.</dd>
+          <dd class="use">Used after lighting work, to check the levels against the design.</dd>
+        </div>
+        <div class="tool">
+          <dt>Thermal camera</dt>
+          <dd>Shows hot spots as a picture, without touching anything.</dd>
+          <dd class="use">Used to find loose connections and overloaded joints in panels.</dd>
+        </div>
+      </dl>
+
+      <h3 class="sub-head">Plumbing</h3>
+      <dl class="tools">
+        <div class="tool">
+          <dt>Pressure test pump</dt>
+          <dd>Fills a line and holds it at pressure, so any leak shows.</dd>
+          <dd class="use">Used on new or repaired water lines before walls and floors are closed.</dd>
+        </div>
+        <div class="tool">
+          <dt>Pipe locator</dt>
+          <dd>Finds buried or hidden pipes without digging.</dd>
+          <dd class="use">Used before digging or drilling, and to trace a line across a site.</dd>
+        </div>
+        <div class="tool">
+          <dt>Drain inspection camera</dt>
+          <dd>A camera on a cable, pushed through a drain to see inside it.</dd>
+          <dd class="use">Used to find where a drain is blocked, broken or wrongly connected.</dd>
+        </div>
+      </dl>
+
+      <h3 class="sub-head">Fire</h3>
+      <dl class="tools">
+        <div class="tool">
+          <dt>Smoke detector test kit</dt>
+          <dd>Releases test smoke up to a detector held on a pole.</dd>
+          <dd class="use">Used at commissioning and in periodic checks, to prove each detector alarms.</dd>
+        </div>
+        <div class="tool">
+          <dt>Hydrant flow test kit</dt>
+          <dd>Measures how much water a hydrant or hose reel gives, and at what pressure.</dd>
+          <dd class="use">Used at handover and in periodic checks, to prove the line performs.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
 </main>
+
 
 <footer class="site">
   <div class="wrap foot">
